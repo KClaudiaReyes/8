@@ -20,8 +20,17 @@ namespace _8
             empleados.Add(8914, "Berta Mazariegos");
 
             Console.WriteLine("nombre original de ID 1624: " + empleados[1624]);
-            
 
+            Console.WriteLine(" ingrese el nuevo nombre: ");
+            string nuevoNombre = Console.ReadLine();
+
+            empleados[1624]= nuevoNombre;
+
+            Console.WriteLine(" lista de emplleados actualizada ");
+            foreach (var item in empleados)
+            {
+                Console.WriteLine("cod: "+ item.Key+ " nombre: "+ item.Value);
+            }
 
         }
     }
